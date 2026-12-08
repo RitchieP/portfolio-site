@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="838" height="238" viewBox="0 0 838 238" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect id="Fade &#194;&#183; Right edge" width="838" height="238" fill="url(#paint0_linear_0_4)"/>
+<defs>
+<linearGradient id="paint0_linear_0_4" x1="0" y1="119" x2="838" y2="119" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="0.38" stop-color="white"/>
+<stop offset="0.54" stop-color="white" stop-opacity="0.82"/>
+<stop offset="0.74" stop-color="white" stop-opacity="0.34"/>
+<stop offset="0.89" stop-color="white" stop-opacity="0.045"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>

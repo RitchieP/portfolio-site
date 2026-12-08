@@ -1,6 +1,5 @@
-import { HiOutlineMail } from "react-icons/hi";
-
 import localFont from "next/font/local";
+import SiteHeader from "@/components/SiteHeader";
 import "./globals.css";
 
 const titilliumWebBold = localFont({
@@ -32,19 +31,7 @@ export default function RootLayout({ children }) {
         className={`${titilliumWebBold.variable} ${titilliumWebLight.variable} ${titilliumWebRegular.variable} ${titilliumWebSemiBold.variable} antialiased no-scrollbar`}
       >
         {/* Top navigation bar that will be shared for all pages. */}
-        <header>
-          <div className="flex justify-between p-5">
-            <p className="text-2xl font-[family-name:var(--font-titillium-web-bold)]">
-              RitchieP
-            </p>
-            <a
-              href="mailto:ritchiepoh@gmail.com"
-            >
-              <HiOutlineMail className="size-7"></HiOutlineMail>
-            </a>
-          </div>
-          <hr className="h-0.5 bg-unhighlighted border-0"/>
-        </header>
+        <SiteHeader />
         {children}
       </body>
     </html>
